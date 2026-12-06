@@ -8,6 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/Tony121228">GitHub</a> ·
+  <a href="https://github.com/Tony121228/ai-text-detector-counter-site">AI Detector Counter Site</a> ·
   <a href="https://github.com/Tony121228/InkEdge">InkEdge</a>
 </p>
 
@@ -36,7 +37,13 @@
 
 ### [AI Detector Counter Site](https://github.com/Tony121228/ai-text-detector-counter-site)
 
-一个热梗搜集整理功能网站。这个项目关注内容的整理、查找和呈现，让零散的网络表达更容易被记录、理解和再次使用。
+**“你像 AI 吗”——作文痕迹雷达 · 文本检测反测站**
+
+一个围绕文本 AI 痕迹分析与表达优化构建的 Web 项目，将文本检测、风险分级、改写建议和知识库积累串成完整的使用流程。用户可以提交文本，查看检测结果与分析理由，再对照不同改写建议调整表达。
+
+- **文本检测与结果展示**：提供文本输入、字数统计、AI 概率分析和低／中／高风险分级，让检测反馈更直观。
+- **改写建议与结果对照**：围绕检测结果提供多个改写建议，支持重新生成与复制，方便比较不同表达方式。
+- **知识库积累**：从样本文本中提取可疑语句与表达特征，持续整理 AI 痕迹规则，为后续分析提供参考。
 
 ### [InkEdge](https://github.com/Tony121228/InkEdge)
 
